@@ -20,7 +20,7 @@ it('runs a GAQL search and flattens the streamed chunks', function () {
     ]);
 
     Http::assertSent(function (Request $request) {
-        return $request->url() === 'https://googleads.googleapis.com/v19/customers/1234567890/googleAds:searchStream'
+        return $request->url() === 'https://googleads.googleapis.com/v26/customers/1234567890/googleAds:searchStream'
             && $request->hasHeader('Authorization', 'Bearer fake-access-token')
             && $request->hasHeader('developer-token', 'fake-developer-token')
             && $request['query'] === 'SELECT campaign.id, campaign.name FROM campaign';

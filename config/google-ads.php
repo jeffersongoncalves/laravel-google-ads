@@ -60,7 +60,7 @@ return [
     | https://developers.google.com/google-ads/api/docs/release-notes
     |
     */
-    'version' => env('GOOGLE_ADS_API_VERSION', 'v19'),
+    'version' => env('GOOGLE_ADS_API_VERSION', 'v26'),
 
     /*
     |--------------------------------------------------------------------------
