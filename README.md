@@ -47,7 +47,7 @@ GOOGLE_ADS_ACCESS_TOKEN=ya29.xxxxxxxxxxxxxxxxxxxx
 GOOGLE_ADS_DEVELOPER_TOKEN=xxxxxxxxxxxxxxxxxxxxxx
 GOOGLE_ADS_CUSTOMER_ID=1234567890
 GOOGLE_ADS_LOGIN_CUSTOMER_ID=
-GOOGLE_ADS_API_VERSION=v19
+GOOGLE_ADS_API_VERSION=v26
 GOOGLE_ADS_TIMEOUT=8
 ```
 
@@ -62,7 +62,7 @@ return [
     'developer_token' => env('GOOGLE_ADS_DEVELOPER_TOKEN'),
     'customer_id' => env('GOOGLE_ADS_CUSTOMER_ID'),
     'login_customer_id' => env('GOOGLE_ADS_LOGIN_CUSTOMER_ID'),
-    'version' => env('GOOGLE_ADS_API_VERSION', 'v19'),
+    'version' => env('GOOGLE_ADS_API_VERSION', 'v26'),
     'timeout' => (int) env('GOOGLE_ADS_TIMEOUT', 8),
 ];
 ```

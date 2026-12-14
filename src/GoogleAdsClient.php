@@ -289,9 +289,9 @@ class GoogleAdsClient
 
     private static function version(): string
     {
-        $version = config('google-ads.version', 'v19');
+        $version = config('google-ads.version', 'v26');
 
-        return is_string($version) && $version !== '' ? $version : 'v19';
+        return is_string($version) && $version !== '' ? $version : 'v26';
     }
 
     private static function timeout(): int
